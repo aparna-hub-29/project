@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css">
+    <title>Pet</title>
+    <style>
+       
+       .topcontent{
+            background-image: url(bg\ pic.jpg);
+       }
+        @media screen and (min-width:1024px) 
+       {
+       .text{
+          padding-left: 150px;
+       }
+       .img{
+          margin-left: 500px;
+       }
+     }
+     .btn{
+          background-color:  rgb(24, 113, 143);
+          border-radius: 40px;
+          color: white;
+     }
+     #slide{
+      justify-items: center;
+     }
+     .Veterinarian p{
+      margin-right: 100px;
+     }
+     .accessories{
+      margin-top: 30px;
+     }
+      .accessories p{
+        margin-left: 50px;
+      }
+      .accessories button{
+        margin-left: 50px;
+      }
+        .review-card{
+            text-align:center;
+            padding:20px;
+            border-radius:10px;
+            transition:0.3s;
+        }
+
+        .active-review{
+            background:#bff6ff;
+            box-shadow:0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .review-img{
+            width:100px;
+            height:100px;
+            border-radius:50%;
+            object-fit:cover;
+            margin-bottom:15px;
+        }
+
+        .review-text{
+            font-size:14px;
+            color:#666;
+        }
+
+        .stars{
+            color:#f8b400;
+            font-size:18px;
+        }
+
+        .footer-box{
+            background-image: url(bg\ pic.jpg);
+            padding:40px 20px;
+            border-radius:20px;
+            margin-top:60px;
+        }
+
+        .pet-logo{
+            width:120px;
+            height:120px;
+            border-radius:50%;
+            object-fit:cover;
+        }
+
+        .social-icons i{
+            font-size:24px;
+            margin:0 10px;
+            color:#0d3b66;
+        }
+    </style>
+</head> 
+<body>
+     <div class="topcontent">
+    <nav class=" navbar navbar-expand-sm">
+        <div class="container-fluid">
+              <a class="navbar-brand" href="#"><i class="fa-solid fa-paw"></i> Pet Care</a>
+              <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#collapsibleNavbar">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="collapsibleNavbar">
+           <ul class="navbar-nav">
+                <li class="nav-item">
+                     <a class="nav-link" href="#">Home</a>
+                </li>
+                <li class="nav-item">
+                     <a class="nav-link" href="#">services</a>
+                </li>
+                <li class="nav-item">
+                     <a class="nav-link" href="#">About us</a>
+                </li>
+                <li class="nav-item">
+                     <a class="nav-link" href="#">Details</a>
+                </li>
+                <li class="nav-item">
+                     <a class="nav-link" href="#">Contact</a>
+                </li>
+            </ul>
+        </div>
+        </div>
+    </nav>
+        <div class="d-flex flex-expand-sm">
+          <div class="text">
+              <h2>Pets<br>Grooming</h2>
+              <p>Treat your pet to a luxurious<br>grooming experience!</p> 
+              <button type="button" class="btn">Book Your Appointment</button>
+          </div>
+          <div class="img">
+               <img src="dog-removebg-preview.png">
+          </div>
+        </div>
+        </div>
+
+
+        <div>
+          <h1 style="text-align: center;">All Pet Care services</h1>
+        <div id="demo" class="carousel slide" data-bs-ride="carousel">
+
+  <!-- Indicators/dots -->
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#demo" data-bs-slide-to="0" class="active"></button>
+    <button type="button" data-bs-target="#demo" data-bs-slide-to="1"></button>
+    <button type="button" data-bs-target="#demo" data-bs-slide-to="2"></button>
+   <button type="button" data-bs-target="#demo" data-bs-slide-to="3"></button>
+</div>
+  
+  <!-- The slideshow/carousel -->
+  <div class="carousel-inner carousel-expand-sm">
+    <div class="carousel-item active"  id="slide">
+      <img src="slide1.jpg" alt="s1" class="d-block" style="width:50%">
+    </div>
+    <div class="carousel-item" id="slide">
+      <img src="slide22.jpg" alt="s2" class="d-block" style="width:50%">
+    </div>
+    <div class="carousel-item" id="slide">
+      <img src="slide3.jpg" alt="s3" class="d-block" style="width:50%">
+    </div>
+    <div class="carousel-item" id="slide">
+      <img src="slide4.jpg" alt="s4" class="d-block" style="width:50%">
+    </div>
+  </div>
+  
+  <!-- Left and right controls/icons -->
+  <button class="carousel-control-prev" type="button" data-bs-target="#demo" data-bs-slide="prev" style="width: 700px;" >
+    <span class="carousel-control-prev-icon"></span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#demo" data-bs-slide="next"  style="width: 700px">
+    <span class="carousel-control-next-icon"></span>
+  </button>
+</div>
+        </div>
+         <!-- Veterinarian -->
+        <div class=" Veterinarian" >
+          <h1 class="text-center fw-bold mb-5" style="text-align: center; margin-top: 20px;">Veterinarians</h1>
+         <div class="row align-items-center">
+
+            <div class="col-md-6 text-center">
+                <img src="petcare.jpg"
+                     class="img-fluid rounded-4">
+            </div>
+              <div class="col-md-6">
+                <h4>Need caring hands of expert veterinarians?</h4>
+
+                <p>
+                    Our veterinary team provides complete healthcare
+                    services and expert advice for your pets.
+                    Meet Our Caring Team of Expert Veterinarians.
+                     Meet Our Dedicated Team of Expert Veterinarians.
+                    Compassionate Care Starts with Our Expert Veterinarians.
+                    Get to Know Our Skilled Veterinary Team.
+                    Meet the Experts Behind Your Pet's Care.
+                    Trusted Veterinarians, Compassionate Care.
+                    Our Experienced Veterinarians Are Here for Your Pets.
+                    A Team of Veterinary Experts You Can Trust.
+                </p>
+
+                <button class="btn btn-custom">
+                    Book your Appointment
+                </button>
+            </div>
+         </div>
+        </div>
+
+        <!--accessories-->
+        <div class="accessories">
+            <h3 class="text-center fw-bold mb-5">
+              Discover a world of stylish pet accessories!!
+        </h3>
+
+        <div class="row align-items-center">
+
+            <div class="col-md-6">
+                <p>
+                    Discover a world of stylish pet accessories,
+                    toys, grooming tools and healthy food products.We offer a high-quality accessories this low cost.shop now and make your pets happy
+                </p>
+
+                <button class="btn btn-custom">
+                    shop now
+                </button>
+            </div>
+
+            <div class="col-md-6 text-center">
+                <img src="dogthings.jpg"
+                     class="img-fluid rounded-4" style="height: 250px;">
+            </div>
+
+        </div>
+        </div>
+
+
+        <!--review-->
+        <div class="container">
+
+          <h2 class="text-center fw-bold mb-5">Client Review</h2>
+
+          <div class="row justify-content-center align-items-center">
+
+          <div class="col-md-3">
+          <div class="review-card">
+          <img src="review1.jpg" class="review-img">
+          <h6 class="fw-bold">Margaret Brown</h6>
+          <p class="review-text">
+          Lorem ipsum dolor sit amet consectetur adipisicing elit.
+          </p>
+          <div class="stars">
+          ★★★★★
+          </div>
+          </div>
+          </div>
+
+          <div class="col-md-3">
+          <div class="review-card active-review">
+          <img src="review2.jpg" class="review-img">
+          <h6 class="fw-bold">Natalie Foster</h6>
+          <p class="review-text">
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolores,
+          reprehenderit.
+          </p>
+          <div class="stars">
+          ★★★★★
+          </div>
+          </div>
+          </div>
+
+          <div class="col-md-3">
+          <div class="review-card">
+          <img src="review3.jpg" class="review-img">
+          <h6 class="fw-bold">Christopher</h6>
+          <p class="review-text">
+          Lorem ipsum dolor sit amet consectetur adipisicing elit.
+          </p>
+          <div class="stars">
+          ★★★★★
+          </div>
+          </div>
+          </div>
+
+          </div>
+
+          <!-- Footer Area -->
+
+          <div class="footer-box">
+
+          <div class="row align-items-center">
+
+          <div class="col-md-4">
+            <b>
+          <ul class="list-unstyled">
+          <li>CONTRACT US</li>
+          <li>ABOUT US</li>
+          <li>HELP CENTER</li>
+          <li>FAQs</li>
+          <li>HOW IT WORK</li>
+          </ul>
+            </b>
+          </div>
+
+          <div class="col-md-4 text-center">
+          <img src="last.jpg"
+          class="pet-logo mb-3">
+
+          <h3><i class="fa-solid fa-paw"></i></h3>
+
+          <div class="social-icons">
+          <i class="fab fa-instagram"></i>
+          <i class="fab fa-facebook"></i>
+          <i class="fab fa-twitter"></i>
+          </div>
+          </div>
+
+          <div class="col-md-4 text-end">
+            <b>
+          <ul class="list-unstyled">
+          <li>DAY CARE</li>
+          <li>PRIVACY & POLICY</li>
+          <li> POPULAR PRODUCT</li>
+          <li>PET CARE</li>
+          <li>BLOG</li>
+          </ul>
+            </b>
+          </div>
+
+          </div>
+
+          </div>
+
+          </div>
+
+</body>
+</html>
+ 
